@@ -1,0 +1,111 @@
+
+[
+  {
+    "message": "شو الخدمات اللي بتقدموها؟",
+    "expected_intents": ["service_inquiry"]
+  },
+  {
+    "message": "كم سعر تصميم المواقع؟",
+    "expected_intents": ["price_inquiry"]
+  },
+  {
+    "message": "بدي أحجز موعد",
+    "expected_intents": ["book_appointment"]
+  },
+  {
+    "message": "بدي ألغي موعدي",
+    "expected_intents": ["cancel_appointment"]
+  },
+  {
+    "message": "خدمتكم ممتازة بس عندي مشكلة",
+    "expected_intents": ["complaint"]
+  }
+
+,
+  {
+    "message": "وين موقع شركتكم؟",
+    "expected_intents": ["general_question"]
+  },
+  {
+    "message": "بدي أحكي مع موظف",
+    "expected_intents": ["human_handoff"]
+  },
+  {
+    "message": "وين وصل طلبي رقم 12345؟",
+    "expected_intents": ["order_status"]
+  },
+  {
+    "message": "ممكن تغيرولي موعدي لبكرا؟",
+    "expected_intents": ["reschedule_appointment"]
+  },
+  {
+    "message": "مرحبا",
+    "expected_intents": ["general_question"]
+  }
+
+,
+  
+  {
+    "message": "Do you offer mobile app development?",
+    "expected_intents": ["service_inquiry"]
+  },
+  {
+    "message": "How much does website design cost?",
+    "expected_intents": ["price_inquiry"]
+  },
+  {
+    "message": "I want to book an appointment.",
+    "expected_intents": ["book_appointment"]
+  },
+  {
+    "message": "I have a complaint about your service.",
+    "expected_intents": ["complaint"]
+  },
+  {
+    "message": "Can I speak to a real person?",
+    "expected_intents": ["human_handoff"]
+  }
+
+,
+  {
+    "message": "بدي أعرف سعر التطبيق وكم بتاخدوا وقت لتطويره",
+    "expected_intents": ["price_inquiry", "service_inquiry"]
+  },
+  {
+    "message": "عندي مشكلة بالموقع وبدي أحكي مع موظف",
+    "expected_intents": ["complaint", "human_handoff"]
+  },
+  {
+    "message": "Can I cancel my appointment and book another one?",
+    "expected_intents": ["cancel_appointment", "book_appointment"]
+  },
+  {
+    "message": "بدي أغير موعدي ليوم الأحد الساعة 10",
+    "expected_intents": ["reschedule_appointment"]
+  },
+  {
+    "message": "شو طرق الدفع المتوفرة عندكم؟",
+    "expected_intents": ["general_question"]
+  },
+  {
+    "message": "سعر تصميم الموقع؟",
+    "expected_intents": ["price_inquiry"]
+  },
+  {
+    "message": "الخدمة مش منيحة والتعامل سيء",
+    "expected_intents": ["complaint"]
+  },
+  {
+    "message": "asdfgh 123 ???",
+    "expected_intents": ["unclear"]
+  },
+  {
+    "message": "Hello, I need help",
+    "expected_intents": ["unclear"]
+  },
+  {
+    "message": "بدي خدمة تصميم موقع بس مش عارف شو أختار",
+    "expected_intents": ["service_inquiry"]
+  }
+
+]
