@@ -1,0 +1,8 @@
+[
+    {
+        "ticket_id": "T001",
+        "customer_id": "C011",
+        "description": "The service was delayed and I am not satisfied with the experience.",
+        "status": "open"
+    }
+]

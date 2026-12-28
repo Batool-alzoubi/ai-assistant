@@ -1,0 +1,37 @@
+[
+  {
+    "service_id": "S001",
+    "name": "Website Design",
+    "description": "Professional website design for businesses.",
+    "price": 450,
+    "duration": "3-4 weeks"
+  },
+  {
+    "service_id": "S002",
+    "name": "Mobile App Development",
+    "description": "Developing mobile applications for Android and iOS.",
+    "price": 800,
+    "duration": "4-6 weeks"
+  },
+  {
+    "service_id": "S003",
+    "name": "Technical Consultation",
+    "description": "Technical advice and IT solutions for businesses.",
+    "price": 50,
+    "duration": "1 hour"
+  },
+  {
+    "service_id": "S004",
+    "name": "Database Design",
+    "description": "Designing and organizing databases.",
+    "price": 200,
+    "duration": "1-2 weeks"
+  },
+  {
+    "service_id": "S005",
+    "name": "System Maintenance",
+    "description": "Maintenance and technical support for systems.",
+    "price": 100,
+    "duration": "2-3 days"
+  }
+]

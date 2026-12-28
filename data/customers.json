@@ -1,0 +1,68 @@
+[
+    {
+        "customer_id": "C001",
+        "name": "Ahmad Ali",
+        "phone": "0791111111",
+        "email": "ahmad@gmail.com"
+    },
+    {
+        "customer_id": "C002",
+        "name": "Sara Khaled",
+        "phone": "0792222222",
+        "email": "sara@gmail.com"
+    },
+    {
+        "customer_id": "C003",
+        "name": "Omar Samir",
+        "phone": "0793333333",
+        "email": "omar@gmail.com"
+    },
+    {
+        "customer_id": "C004",
+        "name": "Lina Ahmad",
+        "phone": "0794444444",
+        "email": "lina@gmail.com"
+    },
+    {
+        "customer_id": "C005",
+        "name": "Noor Hassan",
+        "phone": "0795555555",
+        "email": "noor@gmail.com"
+    },
+    {
+        "customer_id": "C006",
+        "name": "Yousef Adel",
+        "phone": "0796666666",
+        "email": "yousef@gmail.com"
+    },
+    {
+        "customer_id": "C007",
+        "name": "Maya Tarek",
+        "phone": "0797777777",
+        "email": "maya@gmail.com"
+    },
+    {
+        "customer_id": "C008",
+        "name": "Khaled Nasser",
+        "phone": "0798888888",
+        "email": "khaled@gmail.com"
+    },
+    {
+        "customer_id": "C009",
+        "name": "Rana Fadi",
+        "phone": "0799999999",
+        "email": "rana@gmail.com"
+    },
+    {
+        "customer_id": "C010",
+        "name": "Ali Mahmoud",
+        "phone": "0790000000",
+        "email": "ali@gmail.com"
+    },
+    {
+        "customer_id": "C011",
+        "name": "Customer",
+        "phone": "0791234567",
+        "email": "info@techsolutions.com"
+    }
+]

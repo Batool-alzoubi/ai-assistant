@@ -1,84 +1,35 @@
 
-from src.llm_client import chat
-from src.memory import ConversationMemory, load_system_prompt
-
-import arabic_reshaper
-from bidi.algorithm import get_display
-class ChatAssistant:
-
-    def __init__(self):
-        self.memory = ConversationMemory()
-        self.system_prompt = load_system_prompt()
-        self.debug_mode = False
-        self.total_messages = 0
-
-    def send_message(self, user_message):
-
-        if user_message == "/reset":
-            self.memory.save()
-            self.memory.reset()
-            print("Conversation has been reset.")
-            return
-
-        if user_message == "/debug":
-            self.debug_mode = not self.debug_mode
-            print(f"Debug mode: {self.debug_mode}")
-            return
-
-        if user_message == "/stats":
-            print(f"Total messages: {self.total_messages}")
-            print(f"Stored messages: {len(self.memory.get_messages())}")
-            return
-
-        if user_message == "/exit":
-            self.memory.save()
-            print("Goodbye!")
-            return "EXIT"
-
-        self.memory.add_message("user", user_message)
-
-        messages = [
-            {
-                "role": "system",
-                "content": self.system_prompt
-            }
-        ]
-
-        messages.extend(self.memory.get_messages())
-
-        response = chat(messages)
-
-        if response is not None:
-            self.memory.add_message("assistant", response)
-            self.memory.save()
-            self.total_messages += 1
-
-            if self.debug_mode:
-                print("DEBUG: Message sent successfully.")
-
-            return response
-
-        return "عذرًا، حدث خطأ أثناء معالجة طلبك. يرجى المحاولة لاحقًا."
+from src.agent import send_message, start_conversation
 
 
 def main():
+    print("Tech Solutions AI Customer Service Agent")
 
-    assistant = ChatAssistant()
+    conversation_id = input(
+        "Enter conversation ID to continue, or press Enter for a new conversation: "
+    ).strip()
 
-    print("Tech Solutions Customer Service Assistant")
-    print("Type /reset, /debug, /stats or /exit")
+    if not conversation_id:
+        conversation_id = None
+
+    current_id = start_conversation(conversation_id)
+
+    print("\nYour conversation ID:", current_id)
+    print("Type /exit to quit.")
 
     while True:
+        user_message = input("\nYou: ").strip()
 
-        user_message = input("\nYou: ")
-
-        response = assistant.send_message(user_message)
-
-        if response == "EXIT":
+        if user_message.lower() == "/exit":
+            print("Goodbye!")
             break
 
-        if response is not None:
-            print("Assistant:", response)
+        if not user_message:
+            continue
+
+        response = send_message(user_message)
+
+        print("\nAssistant:", response)
 
 
 if __name__ == "__main__":

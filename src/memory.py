@@ -30,9 +30,9 @@ def load_system_prompt():
 
 class ConversationMemory:
 
-    def __init__(self):
+    def __init__(self, conversation_id=None):
+        self.conversation_id = conversation_id or str(uuid.uuid4())
         self.messages = []
-        self.conversation_id = str(uuid.uuid4())
 
     def add_message(self, role, content):
 
@@ -44,12 +44,15 @@ class ConversationMemory:
         if len(self.messages) > MAX_MESSAGES:
             self.messages = self.messages[-MAX_MESSAGES:]
 
+        self.save()
+
     def get_messages(self):
         return self.messages
 
     def reset(self):
         self.messages = []
         self.conversation_id = str(uuid.uuid4())
+        self.save()
 
     def save(self):
 
@@ -64,3 +67,17 @@ class ConversationMemory:
                 ensure_ascii=False,
                 indent=4
             )
+
+    def load(self, conversation_id):
+
+        path = f"conversations/{conversation_id}.json"
+
+        if not os.path.exists(path):
+            return False
+
+        with open(path, "r", encoding="utf-8") as file:
+            self.messages = json.load(file)
+
+        self.conversation_id = conversation_id
+
+        return True

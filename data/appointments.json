@@ -1,0 +1,50 @@
+[
+    {
+        "appointment_id": "A001",
+        "customer_id": "C001",
+        "service_id": "S003",
+        "date": "2026-12-27",
+        "time": "10:00",
+        "status": "booked"
+    },
+    {
+        "appointment_id": "A002",
+        "customer_id": "C002",
+        "service_id": "S001",
+        "date": "2026-12-28",
+        "time": "12:00",
+        "status": "booked"
+    },
+    {
+        "appointment_id": "A003",
+        "customer_id": "C003",
+        "service_id": "S002",
+        "date": "2026-12-29",
+        "time": "15:00",
+        "status": "booked"
+    },
+    {
+        "appointment_id": "A004",
+        "customer_id": "C011",
+        "service_id": "S003",
+        "date": "2026-12-29",
+        "time": "10:00",
+        "status": "cancelled"
+    },
+    {
+        "appointment_id": "A005",
+        "customer_id": "C011",
+        "service_id": "S003",
+        "date": "2026-12-30",
+        "time": "11:00",
+        "status": "booked"
+    },
+    {
+        "appointment_id": "A006",
+        "customer_id": "C001",
+        "service_id": "S001",
+        "date": "2026-12-30",
+        "time": "14:00",
+        "status": "cancelled"
+    }
+]
